@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules/
+
+# Build output
+/.next/
+/out/
+
+# Static assets
+/public/static/
+
+# Test coverage
+/coverage/
+
+# IDE files
+.idea/
+/.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Misc
+.DS_Store
+npm-debug.log
+yarn-debug.log
+yarn-error.log
